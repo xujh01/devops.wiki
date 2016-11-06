@@ -6,6 +6,9 @@
 ##重启
   nginx.exe -s reload
 
+# nginx 配置
+  
+
 
   
 
