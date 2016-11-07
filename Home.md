@@ -20,10 +20,13 @@
   linux 查看进程命令 
   ps -aux|grep nginx
 
-# location 语法
-  location可以把网站的不同部分,定位到不同的处理方式上
+# location 定位
+  location可以把网站的不同部分,定位到不同的处理方式上。
+  
 
-# rewrite 语法
+# rewrite 重写
+  Rewrite 正则表达式  定向后的位置 模式
+  
 
 
 
