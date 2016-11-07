@@ -49,6 +49,19 @@
 
 # rewrite 重写
   Rewrite 正则表达式  重写后的位置 模式
+
+  模式取值：last,break,redirect,permanent
+ 
+  last:表示完成rewrite,不终止重写后的url匹配，即新的url会再走一遍匹配流程.
+
+  break:终止重写后的匹配
+
+  redirect:返回302临时重定向，地址栏会显示跳转后的地址
+
+  permanent:返回301永久重定向，地址栏会显示跳转后的地址
+
+
+  
   
 
 
