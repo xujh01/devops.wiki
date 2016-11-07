@@ -7,17 +7,20 @@
   nginx.exe -s reload
 
 # nginx 配置
-  worker_processes  1;  //工作的子进程数，可修改，太大无益，因为会争用cpu，一般设置为 CPU数*核数。
+  worker_processes：  //工作的子进程数，太大无益，因为会争用cpu，一般设置为 CPU数*核数。
 
-  Event {
-   // 一般是配置nginx连接的特性
-   // 如1个word能同时允许多少连接
-    worker_connections  1024; // 这是指 一个子进程最大允许连1024个连接
-   }
+  Event：  一般是配置nginx连接的特性，如worker_connections可配置1个工作子进程同时允许多少个连接。
+   
+  http:   配置http服务器
 
 
   windows 查看进程命令
   tasklist /FI "imagename eq nginx.exe"
+
+  linux 查看进程命令 
+  ps -aux|grep nginx
+
+
   
 
 
