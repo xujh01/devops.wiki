@@ -23,6 +23,25 @@
 # location 定位
   location可以把网站的不同部分,定位到不同的处理方式上。
   
+  语法： location [=|~|~*|^~] patt {}， 中括号中啥也不写，表示一般匹配。
+  因此,大类型可以分为4种：
+
+  location = patt {} [精准匹配]
+
+  location ^~patt{}  [非正则匹配]
+
+  location ~ patt{} [正则匹配]
+
+  location patt{}  [一般匹配]
+
+  优先级：精确匹配>非正则匹配>正则匹配>一般匹配
+
+  location定位流程：
+  1.精确匹配
+  2.非正则匹配（uri最大匹配）
+  3.正则匹配（按正则匹配设置的顺序）
+  4.一般匹配（uri最大匹配）
+  
 
 # rewrite 重写
   Rewrite 正则表达式  重写后的位置 模式
