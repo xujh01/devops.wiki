@@ -25,7 +25,7 @@
   
 
 # rewrite 重写
-  Rewrite 正则表达式  定向后的位置 模式
+  Rewrite 正则表达式  重写后的位置 模式
   
 
 
